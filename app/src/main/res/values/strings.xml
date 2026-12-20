@@ -216,4 +216,56 @@
 
     <string name="welcome_title">Welcome</string>
     <string name="welcome_message">Please note that when multiple updates are available, there is no need to go update-by-update, you can always install the latest one directly, and then safely delete old updates to free up storage space.</string>
+    <string name="download_switch_confirm_title">Pause active download?</string>
+    <string name="download_switch_confirm_message">Another update is currently downloading. Starting this one will pause the other.</string>
+    <string name="new_updates_found_summary">Tap to view available updates</string>
+    <string name="preferences_summary">Sync, download and install</string>
+    <string name="checking_for_updates">Checking for updates</string>
+    <string name="check_your_internet_connection">Check your internet connection</string>
+    <string name="updates_check_failed">The update check failed. Try again later.</string>
+    <string name="header_last_updates_check_time">Last checked: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Background sync</string>
+    <string name="menu_auto_updates_check_summary">Check for updates in the background</string>
+    <string name="menu_auto_updates_check_interval">Check every</string>
+    <string name="time_unit_day">Day</string>
+    <string name="time_unit_week">Week</string>
+    <string name="time_unit_month">Month</string>
+    <string name="pref_category_download_install">Download and installation</string>
+    <string name="menu_auto_delete_updates_summary">Remove downloaded updates after installation</string>
+    <string name="menu_stream_updates">Stream online updates</string>
+    <string name="menu_stream_updates_summary">Install updates while downloading. Disable to save update packages for export.</string>
+    <string name="menu_view_downloads">View on <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> Downloads</string>
+    <string name="menu_metered_network_warning_summary">Warn before downloading over mobile data</string>
+    <string name="menu_ab_perf_mode_summary">Speed up updates at the cost of device performance</string>
+    <string name="menu_ab_perf_mode_summary_charging">Enabled automatically while charging on AC power</string>
+    <string name="menu_update_recovery_summary">Update recovery partition along with the OS</string>
+    <string name="brand_name" translatable="false">LineageOS</string>
+    <string name="header_build_version" translatable="false">LineageOS <xliff:g id="version" example="23.2">%1$s</xliff:g></string>
+    <string name="build_date">Build date</string>
+    <string name="security_update">Security update</string>
+    <string name="show_changelog">Recent changes</string>
+    <string name="report_issues">Report issues</string>
+    <string name="report_issue_url" translatable="false">https://wiki.lineageos.org/how-to/bugreport/</string>
+    <string name="header_review_updates">Review updates and recent changes on</string>
+    <string name="header_download_url" translatable="false">download.lineageos.org</string>
+    <string name="found_bug">Found a bug? Report it with our bug report guide:</string>
+    <string name="updates_zero_state_title">No updates available</string>
+    <string name="updates_zero_state_description">New builds for this device will appear here when available.</string>
+    <string name="list_update_size">Update size: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Security update: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Major Android upgrade</string>
+    <string name="list_full_install">Full install: Safe to install over any previous build</string>
+    <string name="list_major_upgrade_recovery_install">Major <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> version upgrades must be installed manually. Refer to your device\'s guide to continue.</string>
+    <string name="list_downgrade_blocked">This build is older than the installed system and cannot be applied.</string>
+    <string name="see_more">See %1$d more</string>
+    <string name="see_less">See less</string>
+    <string name="action_open_guide">Open guide</string>
+    <string name="confirm_cancel_dialog_title">Cancel download</string>
+    <string name="confirm_cancel_dialog_message">Cancel the download and delete the file?</string>
+    <string name="cancel_installation_dialog_title">Cancel installation</string>
+    <string name="blocked_update_dialog_title_downgrade">Downgrade blocked</string>
+    <string name="blocked_update_dialog_message_downgrade">This update is older than the current system and cannot be installed.</string>
+    <string name="local_update_import_summary">Select update file to install</string>
+    <string name="local_update_import_success_title">Update imported</string>
+    <string name="local_update_import_success_message">Build date: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nTap the imported update to view available actions.</string>
 </resources>

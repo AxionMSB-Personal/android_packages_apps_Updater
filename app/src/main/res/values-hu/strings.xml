@@ -179,4 +179,52 @@ illetve, ha éppen tölt, akkor még <xliff:g id="percent_charging">%2$d</xliff:
     <string name="action_retry">Retry</string>
     <string name="welcome_title">Üdvözöljük</string>
     <string name="welcome_message">Vegye figyelembe, hogy ha több frissítés is elérhető, nem szükséges mindet telepítenie, csak kizárólag a legfrissebbet, majd biztonságosan törölheti a régi frissítéseket, hogy tárhelyet szabadítson fel.</string>
+    <string name="download_switch_confirm_title">Szünetelteti az aktív letöltést?</string>
+    <string name="download_switch_confirm_message">Egy másik frissítés letöltése már folyamatban van. Ennek az elindítása szüneteltetni fogja a másikat.</string>
+    <string name="new_updates_found_summary">Érintse meg az elérhető frissítések megtekintéséhez</string>
+    <string name="preferences_summary">Szinkronizálás, letöltés és telepítés</string>
+    <string name="checking_for_updates">Frissítések keresése</string>
+    <string name="check_your_internet_connection">Ellenőrizze az internetkapcsolatát</string>
+    <string name="updates_check_failed">A frissítéskeresés sikertelen. Próbálja meg később.</string>
+    <string name="header_last_updates_check_time">Legutóbbi keresés: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Szinkronizálás a háttérben</string>
+    <string name="menu_auto_updates_check_summary">Frissítések keresése a háttérben</string>
+    <string name="menu_auto_updates_check_interval">Frissítési gyakoriság</string>
+    <string name="time_unit_day">Napi</string>
+    <string name="time_unit_week">Heti</string>
+    <string name="time_unit_month">Havi</string>
+    <string name="pref_category_download_install">Letöltés és telepítés</string>
+    <string name="menu_auto_delete_updates_summary">A letöltött frissítések törlése telepítés után</string>
+    <string name="menu_stream_updates">Frissítés online adatfolyamként</string>
+    <string name="menu_stream_updates_summary">Frissítések mentés nélküli telepítése letöltés közben. Kapcsolja ki, ha menteni szeretné a frissítési csomagokat exportáláshoz.</string>
+    <string name="menu_view_downloads">Megtekintés itt: <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> Letöltések</string>
+    <string name="menu_metered_network_warning_summary">Figyelmeztetés mobilinterneten keresztül történő letöltés előtt</string>
+    <string name="menu_ab_perf_mode_summary">Frissítések felgyorsítása a készülék-teljesítmény rovására</string>
+    <string name="menu_ab_perf_mode_summary_charging">Automatikusan engedélyezve hálózatról történő töltés közben</string>
+    <string name="menu_update_recovery_summary">Recovery partíció frissítése az operációs rendszerrel együtt</string>
+    <string name="build_date">A kiadás dátuma</string>
+    <string name="security_update">Biztonsági frissítés</string>
+    <string name="show_changelog">Legutóbbi változások</string>
+    <string name="report_issues">Probléma jelentése</string>
+    <string name="header_review_updates">Frissítések és legutóbbi változások áttekintése</string>
+    <string name="found_bug">Hibát talált? Kövesse a hibabejelentési útmutatót:</string>
+    <string name="updates_zero_state_title">Nincs elérhető frissítés</string>
+    <string name="updates_zero_state_description">A készülékhez készülő új kiadások itt fognak megjelenni, amikor elérhetővé válnak.</string>
+    <string name="list_update_size">Frissítés mérete: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Biztonsági frissítés: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Fő Android-frissítés</string>
+    <string name="list_full_install">Teljes telepítés: Biztonságosan telepíthető bármely korábbi verzióra</string>
+    <string name="list_major_upgrade_recovery_install">Ezt a fő verziófrissítést: <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> manuálisan kell elvégezni. A folytatáshoz olvassa el készüléke útmutatóját.</string>
+    <string name="list_downgrade_blocked">Ez a verzió régebbi, mint a telepített rendszer, ezért nem alkalmazható.</string>
+    <string name="see_more">További %1$d megjelenítése</string>
+    <string name="see_less">Kevesebb megjelenítése</string>
+    <string name="action_open_guide">Útmutató megnyitása</string>
+    <string name="confirm_cancel_dialog_title">A letöltés leállítása</string>
+    <string name="confirm_cancel_dialog_message">Leállítja a letöltést és törli a fájlt?</string>
+    <string name="cancel_installation_dialog_title">Telepítés leállítása</string>
+    <string name="blocked_update_dialog_title_downgrade">Korábbi verzióra váltás blokkolva</string>
+    <string name="blocked_update_dialog_message_downgrade">Ez a frissítés a jelenlegi rendszernél régebbi és nem lehet telepíteni.</string>
+    <string name="local_update_import_summary">Frissítési fájl kiválasztása telepítésre</string>
+    <string name="local_update_import_success_title">Frissítés importálva</string>
+    <string name="local_update_import_success_message">Kiadás dátuma: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nKoppintson az importált frissítésre az elérhető műveletek megtekintéséhez.</string>
 </resources>

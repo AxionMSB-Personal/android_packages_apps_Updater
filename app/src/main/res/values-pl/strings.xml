@@ -184,4 +184,52 @@
     <string name="action_retry">Retry</string>
     <string name="welcome_title">Witaj</string>
     <string name="welcome_message">Pamiętaj, że gdy dostępne są wielokrotne aktualizacje, nie ma potrzeby aktualizować po aktualizacji, zawsze możesz zainstalować najnowszą wersję bezpośrednio, a następnie bezpiecznie usuwać stare aktualizacje, aby zwolnić miejsce w pamięci.</string>
+    <string name="download_switch_confirm_title">Czy wstrzymać aktywne pobieranie?</string>
+    <string name="download_switch_confirm_message">Inna aktualizacja jest obecnie pobierana. Rozpoczęcie tej spowoduje wstrzymanie innej, obecnie pobieranej.</string>
+    <string name="new_updates_found_summary">Dotknij, aby wyświetlić dostępne aktualizacje</string>
+    <string name="preferences_summary">Synchronizacja, pobieranie i instalacja</string>
+    <string name="checking_for_updates">Sprawdzanie dostępności aktualizacji</string>
+    <string name="check_your_internet_connection">Sprawdź swoje połączenie internetowe</string>
+    <string name="updates_check_failed">Sprawdzanie aktualizacji nie powiodło się. Spróbuj ponownie później.</string>
+    <string name="header_last_updates_check_time">Ostatnio sprawdzano: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Synchronizacja w tle</string>
+    <string name="menu_auto_updates_check_summary">Sprawdzaj aktualizacje w tle</string>
+    <string name="menu_auto_updates_check_interval">Sprawdzaj</string>
+    <string name="time_unit_day">Codziennie</string>
+    <string name="time_unit_week">Co tydzień</string>
+    <string name="time_unit_month">Co miesiąc</string>
+    <string name="pref_category_download_install">Pobierz i zainstaluj</string>
+    <string name="menu_auto_delete_updates_summary">Usuwaj pobrane aktualizacje po ich instalacji</string>
+    <string name="menu_stream_updates">Aktualizacje na żywo</string>
+    <string name="menu_stream_updates_summary">Instaluj aktualizacje podczas pobierania. Wyłącz tę opcję, aby zapisać pakiety aktualizacji w celu eksportu.</string>
+    <string name="menu_view_downloads">Zobacz <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> Pobrane</string>
+    <string name="menu_metered_network_warning_summary">Ostrzegaj przed pobraniem poprzez dane komórkowe</string>
+    <string name="menu_ab_perf_mode_summary">Przyspieszaj aktualizacje kosztem wydajności urządzenia</string>
+    <string name="menu_ab_perf_mode_summary_charging">Włączono automatycznie podczas ładowania</string>
+    <string name="menu_update_recovery_summary">Aktualizuj partycję Recovery wraz z systemem operacyjnym</string>
+    <string name="build_date">Data wydania</string>
+    <string name="security_update">Aktualizacje bezpieczeństwa</string>
+    <string name="show_changelog">Ostatnie zmiany</string>
+    <string name="report_issues">Zgłoś błąd</string>
+    <string name="header_review_updates">Przejrzyj aktualizacje i ostatnie zmiany</string>
+    <string name="found_bug">Jakiś błąd? Zgłoś go z naszym przewodnikiem zgłaszania błędów:</string>
+    <string name="updates_zero_state_title">Brak dostępnych aktualizacji</string>
+    <string name="updates_zero_state_description">Nowe kompilacje dla tego urządzenia pojawią się tutaj, gdy będą dostępne.</string>
+    <string name="list_update_size">Rozmiar aktualizacji: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Aktualizacje bezpieczeństwa: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Znacząca aktualizacja systemu Android</string>
+    <string name="list_full_install">Pełna instalacja: Bezpieczna instalacja nadpisująca poprzednie wydania</string>
+    <string name="list_major_upgrade_recovery_install">Główne aktualizacje wersji <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> muszą być zainstalowane ręcznie. Aby kontynuować, zapoznaj się z instrukcjami urządzenia.</string>
+    <string name="list_downgrade_blocked">Ta wersja kompilacji jest starsza niż zainstalowany system i nie może być zastosowana.</string>
+    <string name="see_more">Pokaż %1$d więcej</string>
+    <string name="see_less">Pokaż mniej</string>
+    <string name="action_open_guide">Otwórz poradnik</string>
+    <string name="confirm_cancel_dialog_title">Anuluj pobieranie</string>
+    <string name="confirm_cancel_dialog_message">Czy anulować pobieranie i usunąć plik?</string>
+    <string name="cancel_installation_dialog_title">Anuluj instalację</string>
+    <string name="blocked_update_dialog_title_downgrade">Ograniczono obniżanie wersji</string>
+    <string name="blocked_update_dialog_message_downgrade">Ta aktualizacja jest starsza od obecnej wersji systemu i nie można jej zainstalować.</string>
+    <string name="local_update_import_summary">Wybierz plik aktualizacji do zainstalowania</string>
+    <string name="local_update_import_success_title">Aktualizacja zaimportowana</string>
+    <string name="local_update_import_success_message">Data kompilacji: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nDotknij importowanej aktualizacji, aby wyświetlić dostępne możliwości.</string>
 </resources>

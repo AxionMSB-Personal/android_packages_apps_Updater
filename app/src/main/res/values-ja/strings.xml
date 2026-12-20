@@ -174,4 +174,50 @@
     <string name="action_retry">Retry</string>
     <string name="welcome_title">いらっしゃいませ</string>
     <string name="welcome_message">複数の更新が利用可能な場合は、アップデートごとに更新する必要はありません。最新の更新を常に直接インストールしてから、古い更新を安全に削除してストレージスペースを無料で削除できます。</string>
+    <string name="download_switch_confirm_title">ダウンロードを一時停止しますか？</string>
+    <string name="download_switch_confirm_message">別のアップデートが現在ダウンロード中です。このアップデートを開始すると、他のアップデートは一時停止します。</string>
+    <string name="new_updates_found_summary">タップして利用可能なアップデートを表示</string>
+    <string name="preferences_summary">同期、ダウンロード、インストール</string>
+    <string name="checking_for_updates">アップデートを確認中</string>
+    <string name="check_your_internet_connection">インターネット接続を確認してください</string>
+    <string name="updates_check_failed">アップデートの確認に失敗しました。後でもう一度お試しください。</string>
+    <string name="header_last_updates_check_time">最終確認: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">バックグラウンド同期</string>
+    <string name="menu_auto_updates_check_summary">バックグラウンドでアップデートを確認する</string>
+    <string name="menu_auto_updates_check_interval">チェック間隔</string>
+    <string name="time_unit_day">日</string>
+    <string name="time_unit_week">週</string>
+    <string name="time_unit_month">月</string>
+    <string name="pref_category_download_install">ダウンロードとインストール</string>
+    <string name="menu_auto_delete_updates_summary">インストール後にダウンロードしたアップデートを削除</string>
+    <string name="menu_stream_updates">オンラインアップデートをストリーミング</string>
+    <string name="menu_stream_updates_summary">ダウンロード中にアップデートをインストールします。エクスポート用のアップデートパッケージの保存するには無効にしてください。</string>
+    <string name="menu_view_downloads"><xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> ダウンロードで表示</string>
+    <string name="menu_metered_network_warning_summary">モバイルデータでダウンロードする前に警告する</string>
+    <string name="menu_ab_perf_mode_summary">デバイスのパフォーマンスを犠牲にしてアップデートを高速化する</string>
+    <string name="menu_ab_perf_mode_summary_charging">AC 電源充電中に自動的に有効にする</string>
+    <string name="menu_update_recovery_summary">OS とともにリカバリパーティションもアップデート</string>
+    <string name="build_date">ビルド日時</string>
+    <string name="security_update">セキュリティアップデート</string>
+    <string name="show_changelog">最新の変更点</string>
+    <string name="report_issues">問題を報告する</string>
+    <string name="header_review_updates">アップデートと最新の変更点を確認する</string>
+    <string name="found_bug">バグを見つけましたか？バグレポートガイドの通りに報告してください：</string>
+    <string name="updates_zero_state_title">アップデートはありません</string>
+    <string name="updates_zero_state_description">利用可能な場合、このデバイスの新しいビルドがここに表示されます。</string>
+    <string name="list_update_size">アップデートのサイズ: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">セキュリティアップデート: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">メジャー Android アップグレード</string>
+    <string name="list_full_install">フルインストール：以前のビルドにも安全にインストールできます</string>
+    <string name="list_major_upgrade_recovery_install">メジャー <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> バージョンアップグレードは手動でインストールする必要があります。続行するにはデバイスのガイドを参照してください。</string>
+    <string name="list_downgrade_blocked">このビルドはインストールされているシステムよりも古いため適用できません。</string>
+    <string name="see_less">表示を減らす</string>
+    <string name="action_open_guide">ガイドを開く</string>
+    <string name="confirm_cancel_dialog_title">ダウンロードをキャンセル</string>
+    <string name="confirm_cancel_dialog_message">ダウンロードをキャンセルし、ファイルを削除しますか？</string>
+    <string name="cancel_installation_dialog_title">インストールをキャンセル</string>
+    <string name="blocked_update_dialog_title_downgrade">ダウングレードをブロックしました</string>
+    <string name="blocked_update_dialog_message_downgrade">このアップデートは現在のシステムより古いためインストールできません。</string>
+    <string name="local_update_import_success_title">アップデートをインポートしました</string>
+    <string name="local_update_import_success_message">ビルド日: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nインポートされたアップデートをタップすると、利用可能なアクションを表示します。</string>
 </resources>

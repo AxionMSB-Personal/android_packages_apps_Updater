@@ -177,4 +177,52 @@
     <string name="action_retry">Retry</string>
     <string name="welcome_title">Accueillir</string>
     <string name="welcome_message">Veuillez noter que lorsque plusieurs mises à jour sont disponibles, il n\'est pas nécessaire d\'aller à la mise à jour par mise à jour, vous pouvez toujours installer le dernier directement, puis supprimer en toute sécurité les anciennes mises à jour pour libérer l\'espace de stockage.</string>
+    <string name="download_switch_confirm_title">Mettre en pause le téléchargement en cours ?</string>
+    <string name="download_switch_confirm_message">Une autre mise à jour est en cours de téléchargement. Le démarrage de celle-ci mettra l\'autre en pause.</string>
+    <string name="new_updates_found_summary">Appuyer pour afficher les mises à jour disponibles</string>
+    <string name="preferences_summary">Synchroniser, télécharger et installer</string>
+    <string name="checking_for_updates">Recherche de mises à jour</string>
+    <string name="check_your_internet_connection">Vérifiez votre connexion Internet</string>
+    <string name="updates_check_failed">La vérification de la mise à jour a échoué. Réessayez plus tard.</string>
+    <string name="header_last_updates_check_time">Dernière vérification : <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Synchronisation en arrière-plan</string>
+    <string name="menu_auto_updates_check_summary">Vérifier les mises à jour en arrière-plan</string>
+    <string name="menu_auto_updates_check_interval">Vérifier chaque</string>
+    <string name="time_unit_day">Jour</string>
+    <string name="time_unit_week">Semaine</string>
+    <string name="time_unit_month">Mois</string>
+    <string name="pref_category_download_install">Téléchargement et installation</string>
+    <string name="menu_auto_delete_updates_summary">Supprimer les mises à jour téléchargées après l\'installation</string>
+    <string name="menu_stream_updates">Installation pendant le téléchargement</string>
+    <string name="menu_stream_updates_summary">Installer les mises à jour pendant leur téléchargement. Désactiver cette option pour enregistrer les paquets de mise à jour en vue de leur exportation.</string>
+    <string name="menu_view_downloads">Voir sur les téléchargements de <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g></string>
+    <string name="menu_metered_network_warning_summary">Avertir avant de télécharger sur les données mobiles</string>
+    <string name="menu_ab_perf_mode_summary">Accélérer les mises à jour au détriment des performances de l\'appareil</string>
+    <string name="menu_ab_perf_mode_summary_charging">Activé automatiquement lors de la mise en charge</string>
+    <string name="menu_update_recovery_summary">Mettre à jour la partition de récupération en même temps que le système d\'exploitation</string>
+    <string name="build_date">Date de compilation</string>
+    <string name="security_update">Mise à jour de sécurité</string>
+    <string name="show_changelog">Modifications récentes</string>
+    <string name="report_issues">Signaler les bugs</string>
+    <string name="header_review_updates">Vérifier les mises à jour et les modifications récentes sur</string>
+    <string name="found_bug">Vous avez trouvé un bug ? Signalez-le avec notre guide de rapport de bug :</string>
+    <string name="updates_zero_state_title">Aucune mise à jour disponible</string>
+    <string name="updates_zero_state_description">Les nouvelles versions pour cet appareil apparaîtront ici quand elles seront disponibles.</string>
+    <string name="list_update_size">Taille de la mise à jour : <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Mise à jour de sécurité : <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Mise à jour majeure d\'Android</string>
+    <string name="list_full_install">Installation complète : peut être installée sans risque par-dessus n\'importe quelle version antérieure</string>
+    <string name="list_major_upgrade_recovery_install">Les mises à jour majeures de version de <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> doivent être installées manuellement. Référez-vous au guide de votre appareil pour continuer.</string>
+    <string name="list_downgrade_blocked">Cette version est plus ancienne que le système installé et ne peut pas être appliquée.</string>
+    <string name="see_more">Voir %1$d de plus</string>
+    <string name="see_less">Voir moins</string>
+    <string name="action_open_guide">Ouvrir le guide</string>
+    <string name="confirm_cancel_dialog_title">Annuler le téléchargement</string>
+    <string name="confirm_cancel_dialog_message">Annuler le téléchargement et supprimer le fichier ?</string>
+    <string name="cancel_installation_dialog_title">Annuler l\'installation</string>
+    <string name="blocked_update_dialog_title_downgrade">Rétrogradation bloquée</string>
+    <string name="blocked_update_dialog_message_downgrade">Cette mise à jour est plus ancienne que le système actuel et ne peut pas être installée.</string>
+    <string name="local_update_import_summary">Sélectionner le fichier de mise à jour à installer</string>
+    <string name="local_update_import_success_title">Mise à jour importée</string>
+    <string name="local_update_import_success_message">Date de compilation : <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nAppuyez sur la mise à jour importée pour voir les actions disponibles.</string>
 </resources>

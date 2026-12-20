@@ -178,4 +178,52 @@
     <string name="action_retry">Retry</string>
     <string name="welcome_title">Καλώς ορίσατε</string>
     <string name="welcome_message">Όταν υπάρχουν πολλές διαθέσιμες ενημερώσεις, δε χρειάζεται να τις εγκαταστήσετε όλες με τη σειρά. Μπορείτε να εγκαταστήσετε την πιο πρόσφατη και στη συνέχεια να διαγράψετε τις προηγούμενες για να απελευθερώσετε αποθηκευτικό χώρο.</string>
+    <string name="download_switch_confirm_title">Παύση ενεργής λήψης;</string>
+    <string name="download_switch_confirm_message">Η λήψη μιας άλλης ενημέρωση βρίσκεται σε εξέλιξη. Η εκκίνηση αυτής θα διακόψει την άλλη.</string>
+    <string name="new_updates_found_summary">Πατήστε για να δείτε τις διαθέσιμες ενημερώσεις</string>
+    <string name="preferences_summary">Συγχρονισμός, λήψη και εγκατάσταση</string>
+    <string name="checking_for_updates">Έλεγχος για ενημερώσεις</string>
+    <string name="check_your_internet_connection">Ελέγξτε τη σύνδεσή σας στο διαδίκτυο</string>
+    <string name="updates_check_failed">Ο έλεγχος ενημερώσεων απέτυχε. Προσπαθήστε ξανά αργότερα.</string>
+    <string name="header_last_updates_check_time">Τελευταίος έλεγχος: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Συγχρονισμός στο παρασκήνιο</string>
+    <string name="menu_auto_updates_check_summary">Έλεγχος για ενημερώσεις στο παρασκήνιο</string>
+    <string name="menu_auto_updates_check_interval">Έλεγχος κάθε</string>
+    <string name="time_unit_day">Μέρα</string>
+    <string name="time_unit_week">Εβδομάδα</string>
+    <string name="time_unit_month">Μήνα</string>
+    <string name="pref_category_download_install">Λήψη και εγκατάσταση</string>
+    <string name="menu_auto_delete_updates_summary">Διαγραφή ληφθέντων ενημερώσεων μετά την εγκατάσταση</string>
+    <string name="menu_stream_updates">Διαδικτυακές ενημερώσεις</string>
+    <string name="menu_stream_updates_summary">Εγκατάσταση ενημερώσεων κατά τη λήψη. Απενεργοποιήστε για αποθήκευση του πακέτου ενημέρωσης για εξαγωγή.</string>
+    <string name="menu_view_downloads">Προβολή στις Λήψεις <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g></string>
+    <string name="menu_metered_network_warning_summary">Προειδοποίηση πριν από τη λήψη μέσω δεδομένων κινητής τηλεφωνίας</string>
+    <string name="menu_ab_perf_mode_summary">Επιτάχυνση ενημερώσεων εις βάρος των επιδόσεων της συσκευής</string>
+    <string name="menu_ab_perf_mode_summary_charging">Ενεργοποιείται αυτόματα κατά τη φόρτιση με τροφοδοσία AC</string>
+    <string name="menu_update_recovery_summary">Ενημέρωση του recovery partition μαζί με το λειτουργικό σύστημα</string>
+    <string name="build_date">Ημερομηνία έκδοσης</string>
+    <string name="security_update">Ενημέρωση ασφάλειας</string>
+    <string name="show_changelog">Πρόσφατες αλλαγές</string>
+    <string name="report_issues">Αναφορά προβλημάτων</string>
+    <string name="header_review_updates">Επισκόπηση ενημερώσεων και πρόσφατων αλλαγών στο</string>
+    <string name="found_bug">Βρήκατε πρόβλημα; Αναφέρετέ το με τον βοηθό αναφοράς σφαλμάτων:</string>
+    <string name="updates_zero_state_title">Δεν υπάρχουν διαθέσιμες ενημερώσεις</string>
+    <string name="updates_zero_state_description">Νέες εκδόσεις για αυτήν τη συσκευή θα εμφανιστούν εδώ όταν είναι διαθέσιμες.</string>
+    <string name="list_update_size">Μέγεθος ενημέρωσης: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Ενημέρωση ασφάλειας: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Σημαντική αναβάθμιση Android</string>
+    <string name="list_full_install">Πλήρης εγκατάσταση: Ασφαλές για εγκατάσταση πάνω από οποιαδήποτε προηγούμενη έκδοση</string>
+    <string name="list_major_upgrade_recovery_install">Οι μεγάλες αναβαθμίσεις του <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> πρέπει να εγκατασταθούν χειροκίνητα. Ανατρέξτε στον οδηγό της συσκευής σας για να συνεχίσετε.</string>
+    <string name="list_downgrade_blocked">Αυτή η έκδοση είναι παλαιότερη από το τρέχον σύστημα και δεν μπορεί να εγκατασταθεί.</string>
+    <string name="see_more">Προβολή %1$d επιπλέον</string>
+    <string name="see_less">Προβολή λιγότερων</string>
+    <string name="action_open_guide">Άνοιγμα οδηγού</string>
+    <string name="confirm_cancel_dialog_title">Ακύρωση λήψης</string>
+    <string name="confirm_cancel_dialog_message">Ακύρωση λήψης και διαγραφή αρχείου;</string>
+    <string name="cancel_installation_dialog_title">Ακύρωση εγκατάστασης</string>
+    <string name="blocked_update_dialog_title_downgrade">Η υποβάθμιση αποκλείστηκε</string>
+    <string name="blocked_update_dialog_message_downgrade">Αυτή η ενημέρωση είναι παλαιότερη από το τρέχον σύστημα και δεν μπορεί να εγκατασταθεί.</string>
+    <string name="local_update_import_summary">Επιλέξτε αρχείο ενημέρωσης για εγκατάσταση</string>
+    <string name="local_update_import_success_title">Η ενημέρωση εισήχθη</string>
+    <string name="local_update_import_success_message">Ημερομηνία έκδοσης: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nΠατήστε την εισηγμένη ενημέρωση για να δείτε τις διαθέσιμες ενέργειες.</string>
 </resources>

@@ -181,4 +181,52 @@
     <string name="action_retry">Retry</string>
     <string name="welcome_title">Bun venit</string>
     <string name="welcome_message">Vă rugăm să rețineți că, atunci când sunt disponibile mai multe actualizări, nu este nevoie să treceți prin fiecare dintre ele, ci puteți instala întotdeauna cea mai recentă în mod direct și apoi să ștergeți în siguranță actualizările vechi pentru a elibera spațiul de stocare.</string>
+    <string name="download_switch_confirm_title">Întrerupeți descărcarea activă?</string>
+    <string name="download_switch_confirm_message">O altă actualizare se descarcă în prezent. Începerea acesteia o va întrerupe pe cealaltă.</string>
+    <string name="new_updates_found_summary">Atingeți pentru a vizualiza actualizările disponibile</string>
+    <string name="preferences_summary">Sincronizare, descărcare și instalare</string>
+    <string name="checking_for_updates">Căutare actualizări</string>
+    <string name="check_your_internet_connection">Verificați-vă conexiunea la internet</string>
+    <string name="updates_check_failed">Verificarea actualizării a eșuat. Încercați din nou mai târziu.</string>
+    <string name="header_last_updates_check_time">Ultima verificare: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Sincronizare fundal</string>
+    <string name="menu_auto_updates_check_summary">Verifică dacă există actualizări în fundal</string>
+    <string name="menu_auto_updates_check_interval">Verifică în fiecare</string>
+    <string name="time_unit_day">Zi</string>
+    <string name="time_unit_week">Săptămână</string>
+    <string name="time_unit_month">Lună</string>
+    <string name="pref_category_download_install">Descărcare și instalare</string>
+    <string name="menu_auto_delete_updates_summary">Eliminați actualizările descărcate după instalare</string>
+    <string name="menu_stream_updates">Actualizări online prin streaming</string>
+    <string name="menu_stream_updates_summary">Instalați actualizările în timpul descărcării. Dezactivați pentru a salva pachetele de actualizare pentru export.</string>
+    <string name="menu_view_downloads">Vezi pe <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> Descărcări</string>
+    <string name="menu_metered_network_warning_summary">Avertizează înainte de a descărca pe date mobile</string>
+    <string name="menu_ab_perf_mode_summary">Accelerează actualizările la costul performanței dispozitivului</string>
+    <string name="menu_ab_perf_mode_summary_charging">Activat automat în timpul încărcării AC</string>
+    <string name="menu_update_recovery_summary">Actualizare partiție de recuperare împreună cu OS</string>
+    <string name="build_date">Dată de compilare</string>
+    <string name="security_update">Actualizare de securitate</string>
+    <string name="show_changelog">Schimbări recente</string>
+    <string name="report_issues">Raportează o problemă</string>
+    <string name="header_review_updates">Revizuiți actualizările și modificările recente la</string>
+    <string name="found_bug">Ați găsit un bug? Raportați-l cu ghidul nostru de raportare a erorilor:</string>
+    <string name="updates_zero_state_title">Nu există actualizări disponibile</string>
+    <string name="updates_zero_state_description">Noi build-uri pentru acest dispozitiv vor apărea aici atunci când vor fi disponibile.</string>
+    <string name="list_update_size">Dimensiune actualizare: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Actualizare de securitate: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Îmbunătățire majoră Android</string>
+    <string name="list_full_install">Instalare completă: Sigur de instalat peste orice versiune anterioară</string>
+    <string name="list_major_upgrade_recovery_install">Upgrade-urile majore <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> trebuie instalate manual. Consultați ghidul dispozitivului pentru a continua.</string>
+    <string name="list_downgrade_blocked">Această versiune este mai veche decât sistemul instalat și nu poate fi aplicată.</string>
+    <string name="see_more">Vezi încă %1$d</string>
+    <string name="see_less">Afișați mai puține</string>
+    <string name="action_open_guide">Deschide ghidul</string>
+    <string name="confirm_cancel_dialog_title">Anulare descărcare</string>
+    <string name="confirm_cancel_dialog_message">Anulați descărcarea și ștergeți fișierul?</string>
+    <string name="cancel_installation_dialog_title">Anulați instalarea</string>
+    <string name="blocked_update_dialog_title_downgrade">Downgradare blocată</string>
+    <string name="blocked_update_dialog_message_downgrade">Această actualizare este mai veche decât sistemul actual și nu poate fi instalată.</string>
+    <string name="local_update_import_summary">Selectați fișierul de actualizare pentru a-l instala</string>
+    <string name="local_update_import_success_title">Actualizare importată</string>
+    <string name="local_update_import_success_message">Data compilării: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nAtinge actualizarea importată pentru a vedea acţiunile disponibile.</string>
 </resources>

@@ -109,4 +109,54 @@
     <string name="local_update_name">Atualização local</string>
     <string name="welcome_title">Bem-vindo</string>
     <string name="welcome_message">Observe que, quando várias atualizações estiverem disponíveis, não há necessidade de atualizar a atualização, você sempre pode instalar o mais recente diretamente e excluir com segurança atualizações antigas para liberar o espaço de armazenamento.</string>
+    <string name="download_switch_confirm_title">Pausar o download ativo?</string>
+    <string name="download_switch_confirm_message">Outra atualização está atualmente a ser transferida. Começar esta irá pausar a outra.</string>
+    <string name="new_updates_found_summary">Toque para ver as atualizações disponíveis</string>
+    <string name="text_download_speed">%1$s, %2$s/s</string>
+    <string name="preferences_summary">Sincronizar, transferir e instalar</string>
+    <string name="check_for_updates">Procurar atualizações</string>
+    <string name="checking_for_updates">A procurar atualizações</string>
+    <string name="check_your_internet_connection">Verifique a sua ligação à internet</string>
+    <string name="updates_check_failed">Falha ao procurar por atualizações. Tente novamente mais tarde.</string>
+    <string name="header_last_updates_check_time">Última verificação: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Sincronização em segundo plano</string>
+    <string name="menu_auto_updates_check_summary">Verificar se há atualizações em segundo plano</string>
+    <string name="menu_auto_updates_check_interval">Verificar a cada</string>
+    <string name="time_unit_day">Dia</string>
+    <string name="time_unit_week">Semana</string>
+    <string name="time_unit_month">Mês</string>
+    <string name="pref_category_download_install">Transferência e instalação</string>
+    <string name="menu_auto_delete_updates_summary">Remover atualizações transferidas após a instalação</string>
+    <string name="menu_stream_updates">Instalar enquanto transfere</string>
+    <string name="menu_stream_updates_summary">Instalar as atualizações enquanto são transferidas. Desative para poder guardar e exportar o ficheiro de instalação.</string>
+    <string name="menu_view_downloads">Ver em Transferências <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g></string>
+    <string name="menu_metered_network_warning_summary">Avisar antes de transferir por dados móveis</string>
+    <string name="menu_ab_perf_mode_summary">Acelerar atualizações ao custo de desempenho do dispositivo</string>
+    <string name="menu_ab_perf_mode_summary_charging">Ativado automaticamente enquanto carrega</string>
+    <string name="menu_update_recovery_summary">Atualizar partição de recuperação juntamente com o SO</string>
+    <string name="build_date">Data de compilação</string>
+    <string name="security_update">Atualização de segurança</string>
+    <string name="show_changelog">Alterações recentes</string>
+    <string name="report_issues">Reportar problemas</string>
+    <string name="header_review_updates">Rever atualizações e alterações recentes em</string>
+    <string name="found_bug">Encontrou um erro? Reporte com o nosso guia de relatórios de erro:</string>
+    <string name="updates_zero_state_title">Sem atualizações disponíveis</string>
+    <string name="updates_zero_state_description">Novas compilações para este dispositivo aparecerão aqui, quando disponíveis.</string>
+    <string name="list_update_size">Tamanho da atualização: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Atualização de segurança: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Atualização principal do Android</string>
+    <string name="list_full_install">Instalação completa: Segura para instalar sobre qualquer compilação anterior</string>
+    <string name="list_major_upgrade_recovery_install">As atualizações principais de <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> devem ser instaladas manualmente. Consulte o guia do seu dispositivo para continuar.</string>
+    <string name="list_downgrade_blocked">Esta compilação é mais antiga do que o sistema instalado e não pode ser aplicada.</string>
+    <string name="see_more">Ver mais %1$d</string>
+    <string name="see_less">Ver menos</string>
+    <string name="action_open_guide">Abrir o guia</string>
+    <string name="confirm_cancel_dialog_title">Cancelar transferência</string>
+    <string name="confirm_cancel_dialog_message">Cancelar a transferência e eliminar o ficheiro?</string>
+    <string name="cancel_installation_dialog_title">Cancelar instalação</string>
+    <string name="blocked_update_dialog_title_downgrade">Reversão bloqueada</string>
+    <string name="blocked_update_dialog_message_downgrade">Esta atualização é mais antiga do que o sistema atual e não pode ser instalada.</string>
+    <string name="local_update_import_summary">Selecione o ficheiro de atualização a instalar</string>
+    <string name="local_update_import_success_title">Atualização importada</string>
+    <string name="local_update_import_success_message">Data de compilação: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nToque na atualização importada para ver as ações disponíveis.</string>
 </resources>

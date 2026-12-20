@@ -177,4 +177,52 @@
     <string name="action_retry">Retry</string>
     <string name="welcome_title">Benvenuto</string>
     <string name="welcome_message">Si prega di notare che quando sono disponibili più aggiornamenti, non è necessario accedere per aggiornare, è sempre possibile installare direttamente l\'ultimo direttamente e quindi eliminare in modo sicuro vecchi aggiornamenti per liberare lo spazio di archiviazione.</string>
+    <string name="download_switch_confirm_title">Sospendere lo scaricamento in corso?</string>
+    <string name="download_switch_confirm_message">Un altro aggiornamento è attualmente in fase di scaricamento. Avviando questo, l\'altro verrà messo in pausa.</string>
+    <string name="new_updates_found_summary">Tocca per visualizzare gli aggiornamenti disponibili</string>
+    <string name="preferences_summary">Cerca aggiornamenti, scarica e installa</string>
+    <string name="checking_for_updates">Ricerca degli aggiornamenti in corso</string>
+    <string name="check_your_internet_connection">Verifica la tua connessione a internet</string>
+    <string name="updates_check_failed">Ricerca degli aggiornamenti non riuscita. Riprova più tardi.</string>
+    <string name="header_last_updates_check_time">Ultima ricerca: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Ricerca automatica</string>
+    <string name="menu_auto_updates_check_summary">Cerca aggiornamenti in background</string>
+    <string name="menu_auto_updates_check_interval">Cerca ogni</string>
+    <string name="time_unit_day">Giorno</string>
+    <string name="time_unit_week">Settimana</string>
+    <string name="time_unit_month">Mese</string>
+    <string name="pref_category_download_install">Download e installazione</string>
+    <string name="menu_auto_delete_updates_summary">Rimuovi gli aggiornamenti scaricati dopo l\'installazione</string>
+    <string name="menu_stream_updates">Streaming degli aggiornamenti via rete</string>
+    <string name="menu_stream_updates_summary">Installa gli aggiornamenti durante lo scaricamente. Disabilita per conservare i pacchetti di aggiornamento per poterli esportare.</string>
+    <string name="menu_view_downloads">Visualizza su <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> Downloads</string>
+    <string name="menu_metered_network_warning_summary">Avverti prima di scaricare con dati mobili</string>
+    <string name="menu_ab_perf_mode_summary">Accelera gli aggiornamenti a scapito delle prestazioni del dispositivo</string>
+    <string name="menu_ab_perf_mode_summary_charging">Attivato automaticamente durante la ricarica con alimentazione da rete elettrica</string>
+    <string name="menu_update_recovery_summary">Aggiorna la partizione di recovery insieme al sistema operativo</string>
+    <string name="build_date">Data della build</string>
+    <string name="security_update">Aggiornamento di sicurezza</string>
+    <string name="show_changelog">Modifiche recenti</string>
+    <string name="report_issues">Segnala problemi</string>
+    <string name="header_review_updates">Revisiona aggiornamenti e modifiche recenti su</string>
+    <string name="found_bug">Trovato un bug? Segnalalo con la nostra guida alla segnalazione di bug:</string>
+    <string name="updates_zero_state_title">Nessun aggiornamento disponibile</string>
+    <string name="updates_zero_state_description">Le nuove build per questo dispositivo appariranno qui quando disponibili.</string>
+    <string name="list_update_size">Dimensione aggiornamento: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Aggiornamento di sicurezza: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Aggiornamento versione di Android</string>
+    <string name="list_full_install">Installazione full: Sicura da installare su qualsiasi build precedente</string>
+    <string name="list_major_upgrade_recovery_install">Gli aggiornamenti della versione <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> devono essere installati manualmente. Consultare la guida del dispositivo per continuare.</string>
+    <string name="list_downgrade_blocked">Questo aggiornamento è più vecchio del sistema attualmente installato e non può essere applicato.</string>
+    <string name="see_more">Mostra %1$d in più</string>
+    <string name="see_less">Mostra meno</string>
+    <string name="action_open_guide">Apri guida</string>
+    <string name="confirm_cancel_dialog_title">Annulla download</string>
+    <string name="confirm_cancel_dialog_message">Annullare il download ed eliminare il file?</string>
+    <string name="cancel_installation_dialog_title">Annulla installazione</string>
+    <string name="blocked_update_dialog_title_downgrade">Downgrade bloccato</string>
+    <string name="blocked_update_dialog_message_downgrade">Questo aggiornamento è più vecchio del sistema attuale e non può essere installato.</string>
+    <string name="local_update_import_summary">Seleziona il file di aggiornamento da installare</string>
+    <string name="local_update_import_success_title">Aggiornamento importato</string>
+    <string name="local_update_import_success_message">Data della build: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\nTocca l\'aggiornamento importato per visualizzare le azioni disponibili.</string>
 </resources>

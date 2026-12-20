@@ -185,4 +185,52 @@
     <string name="action_retry">Повторить</string>
     <string name="welcome_title">Добро пожаловать</string>
     <string name="welcome_message">Обратите внимание, что когда доступно несколько обновлений, нет необходимости перейти на обновления, вы всегда можете установить последний непосредственно, а затем безопасно удалять старые обновления, чтобы освободить место для хранения.</string>
+    <string name="download_switch_confirm_title">Приостановить активную загрузку?</string>
+    <string name="download_switch_confirm_message">В данный момент загружается другое обновление. Запуск этого обновления приведет к приостановке работы другого.</string>
+    <string name="new_updates_found_summary">Нажмите для просмотра доступных обновлений</string>
+    <string name="preferences_summary">Синхронизация, загрузка и установка</string>
+    <string name="checking_for_updates">Проверка обновлений</string>
+    <string name="check_your_internet_connection">Проверьте подключение к интернету</string>
+    <string name="updates_check_failed">Не удалось проверить обновления. Повторите попытку позже.</string>
+    <string name="header_last_updates_check_time">Последняя проверка: <xliff:g id="time" example="01:23">%1$s</xliff:g></string>
+    <string name="pref_category_background_sync">Фоновая синхронизация</string>
+    <string name="menu_auto_updates_check_summary">Проверять обновления в фоне</string>
+    <string name="menu_auto_updates_check_interval">Период проверки</string>
+    <string name="time_unit_day">День</string>
+    <string name="time_unit_week">Неделя</string>
+    <string name="time_unit_month">Месяц</string>
+    <string name="pref_category_download_install">Загрузка и установка</string>
+    <string name="menu_auto_delete_updates_summary">Удалять загруженные обновления после установки</string>
+    <string name="menu_stream_updates">Трансляция онлайн-обновлений</string>
+    <string name="menu_stream_updates_summary">Установка обновлений во время загрузки. Отключите, чтобы сохранить пакеты обновлений для экспорта.</string>
+    <string name="menu_view_downloads">Просмотреть <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> в загрузках</string>
+    <string name="menu_metered_network_warning_summary">Предупреждать перед загрузкой через мобильную сеть</string>
+    <string name="menu_ab_perf_mode_summary">Ускорять обновление за счет снижения производительности устройства</string>
+    <string name="menu_ab_perf_mode_summary_charging">Включается автоматически при зарядке</string>
+    <string name="menu_update_recovery_summary">Обновлять раздел восстановления вместе с системой</string>
+    <string name="build_date">Дата сборки</string>
+    <string name="security_update">Обновления безопасности</string>
+    <string name="show_changelog">Последние изменения</string>
+    <string name="report_issues">Сообщить о проблемах</string>
+    <string name="header_review_updates">Просмотр обновлений и последних изменений на</string>
+    <string name="found_bug">Нашли ошибку? Сообщите об этом с помощью нашего руководства по исправлению ошибок:</string>
+    <string name="updates_zero_state_title">Обновления отсутствуют</string>
+    <string name="updates_zero_state_description">Новые сборки для этого устройства будут появляться здесь, когда они станут доступны.</string>
+    <string name="list_update_size">Размер обновления: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
+    <string name="list_security_update">Обновление безопасности: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
+    <string name="list_major_android_upgrade">Большое обновление Android</string>
+    <string name="list_full_install">Полная установка: можно безопасно устанавливать поверх любой предыдущей сборки</string>
+    <string name="list_major_upgrade_recovery_install">Крупные обновления версии <xliff:g id="brand_name" example="LineageOS">%1$s</xliff:g> необходимо устанавливать вручную. Для продолжения обратитесь к руководству по вашему устройству.</string>
+    <string name="list_downgrade_blocked">Эта сборка старше установленной системы, поэтому ее установка невозможна.</string>
+    <string name="see_more">Развернуть %1$d</string>
+    <string name="see_less">Свернуть</string>
+    <string name="action_open_guide">Открыть руководство</string>
+    <string name="confirm_cancel_dialog_title">Отменить загрузку</string>
+    <string name="confirm_cancel_dialog_message">Отменить загрузку и удалить файл?</string>
+    <string name="cancel_installation_dialog_title">Отменить установку</string>
+    <string name="blocked_update_dialog_title_downgrade">Понижение версии заблокировано</string>
+    <string name="blocked_update_dialog_message_downgrade">Это обновление старше текущей версии системы и не может быть установлено.</string>
+    <string name="local_update_import_summary">Выберите файл обновления для установки</string>
+    <string name="local_update_import_success_title">Обновление импортировано</string>
+    <string name="local_update_import_success_message">Дата сборки: <xliff:g id="build_date" example="Apr 27">%1$s</xliff:g>\n\tНажмите на импортированное обновление, чтобы просмотреть доступные действия.</string>
 </resources>

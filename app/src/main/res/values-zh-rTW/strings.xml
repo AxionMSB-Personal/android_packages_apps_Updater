@@ -109,4 +109,5 @@
     <string name="local_update_import_failure">無法導入本地更新</string>
     <string name="welcome_title">歡迎</string>
     <string name="welcome_message">請注意，當有多個更新可用時，無需逐漸更新，您可以隨時直接安裝最新的更新，然後安全地刪除舊更新以釋放存儲空間。</string>
+    <string name="text_download_speed">%1$s，%2$s/秒</string>
 </resources>
