@@ -15,6 +15,7 @@ import android.content.ServiceConnection;
 import android.net.Uri;
 import android.os.Bundle;
 import android.os.IBinder;
+import android.view.WindowManager;
 import android.widget.Toast;
 
 import androidx.activity.result.ActivityResultLauncher;
@@ -145,6 +146,7 @@ public class UpdatesActivity extends UpdatesScaffoldActivity implements UpdateIm
                 .setCancelable(false)
                 .create();
 
+        getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
         importDialog.show();
     }
 
@@ -154,6 +156,7 @@ public class UpdatesActivity extends UpdatesScaffoldActivity implements UpdateIm
             importDialog.dismiss();
             importDialog = null;
         }
+        getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
 
         if (update == null) {
             new AlertDialog.Builder(this)
@@ -169,6 +172,21 @@ public class UpdatesActivity extends UpdatesScaffoldActivity implements UpdateIm
                 .setMessage(getString(
                         R.string.local_update_import_success_message,
                         StringUtil.formatBuildDate(this, update.getTimestamp())))
+                .setPositiveButton(android.R.string.ok, null)
+                .show();
+    }
+
+    @Override
+    public void onImportFailed(String errorReason) {
+        if (importDialog != null) {
+            importDialog.dismiss();
+            importDialog = null;
+        }
+        getWindow().clearFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.local_update_import)
+                .setMessage(errorReason)
                 .setPositiveButton(android.R.string.ok, null)
                 .show();
     }
