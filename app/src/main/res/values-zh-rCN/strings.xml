@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="update_available">更新可用</string>
     <string name="display_name">更新者</string>
     <string name="up_to_date">最新</string>
